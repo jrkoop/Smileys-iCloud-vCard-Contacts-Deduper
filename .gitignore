@@ -143,6 +143,12 @@ venv.bak/
 .dmypy.json
 dmypy.json
 vcard_tool_settings.json
+*.vcf
+*.csv
+*.xls
+*.xlsx
+*.doc
+*.docx
 
 # Pyre type checker
 .pyre/
