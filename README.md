@@ -1,4 +1,4 @@
-## Smileys iCloud vCard Contacts Deduper
+## Smiley's iCloud vCard Contacts Deduper
 A Python utility to help anyone who has lived through the iCloud/Exchange sync hell and has tens of thousand of duplicate contacts on their iPhone 🤬.
 * Renamed to 'vcard-tool' for command line ease 🖥️.
 * De-duplicate and clean up bloated iCloud / Outlook contacts 🪪.
