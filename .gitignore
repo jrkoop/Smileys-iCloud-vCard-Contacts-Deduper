@@ -142,6 +142,7 @@ venv.bak/
 .mypy_cache/
 .dmypy.json
 dmypy.json
+vcard_tool_settings.json
 
 # Pyre type checker
 .pyre/
