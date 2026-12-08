@@ -1,0 +1,79 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 17.0//EN
+N:Smith;John;A.;Dr.;Jr.
+FN:Dr. John A. Smith Jr.
+ORG:Acme Corp;Engineering;
+TITLE:Director
+EMAIL;type=INTERNET;type=WORK;type=pref:john@acme.example.com
+EMAIL;type=INTERNET;type=HOME:JOHN@ACME.EXAMPLE.COM
+TEL;type=CELL;type=VOICE;type=pref:(919) 555-0101
+TEL;type=WORK;type=VOICE:+1 919-555-0101
+item1.ADR;type=HOME;type=pref:;;123 Main St\nApt 4;Springfield;NC;27601;United States
+item2.URL;type=pref:ms-outlook://people/v2/3d0929e99bff8abfe64ad3c23b58aaaa
+item2.X-ABLabel:Outlook
+item3.URL:https://acme.example.com
+item3.X-ABLabel:_$!<HomePage>!$_
+NOTE:This contact is read-only. To make changes\, tap the link above to edit in Outlook.\nThis contact is read-only. To make changes\, tap the link above to edit in Outlook.
+BDAY;value=date:1970-03-15
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Doe;Jane;;;
+FN:Jane Doe
+TEL;TYPE=CELL:919.555.0102
+NOTE:Met at the regional conference\\\\\\\, 2019.\\nLikes hiking\\; has two dogs.\\n\\nThis contact is read-only. To make changes\\, tap the link above to edi
+CATEGORIES:Friends
+item1.X-ABDATE:2005-06-20
+item1.X-ABLabel:_$!<Anniversary>!$_
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Doe;Jane;A.;;
+FN:Jane A. Doe
+EMAIL;TYPE=WORK:jane@example.com
+TITLE:VP Engineering
+ADR;TYPE=HOME:;;456 Oak Ave;Cary;NC;27513;
+NOTE:Prefers email over phone.
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Jane Doe
+EMAIL:jane@example.com
+TEL:(919) 555-0102
+TITLE:Director
+ADR;TYPE=HOME:;;456 Oak Ave\\\\\\\\\\\\\\\\;Cary;NC;27513;USA
+NOTE:Prefers email over phone. Daughter: Emma.
+BDAY:1980-02-02
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Bill Smith
+TEL;TYPE=HOME:919-555-0103
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:William Smith
+TEL;TYPE=HOME:(919) 555-0103
+EMAIL:will@example.org
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Pat Lee
+ORG:Northwind Utilities
+TEL;TYPE=WORK:919-555-0110
+NOTE:September 30\, 2020 14:58:\n\n------------------------------\n\nRITM0123456 - Updated by script Sync-Directory.ps1 to correct attributes\n\nTerminated by SailPoint on10-Aug-2020 under Request Number 100001\n\nTerminated by SailPoint on 10-Aug-2020 under Request Number 100001
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+ORG:Northwind Utilities;
+TEL;TYPE=WORK:919-555-0110
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:;;;;
+FN:
+TEL;TYPE=CELL:
+item1.URL:ms-outlook://people/v2/abc
+item1.X-ABLabel:
+END:VCARD
