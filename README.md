@@ -79,3 +79,5 @@ Written by Claude (Anthropic's AI model) in collaboration with Rodger Koopman at
 
 ## License
 MIT. See [LICENSE](LICENSE). Provided as is, with no warranty: back up your contacts first. Contributions welcome.
+
+![sbs_logo](assets/sbs_logo.png)
