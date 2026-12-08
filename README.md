@@ -78,4 +78,4 @@ Found a pattern worth sharing? Please open an issue or pull request with an **an
 Written by Claude (Anthropic's AI model) in collaboration with Rodger Koopman at Smiley's Basement Software, who defined the requirements, tested it against a real ~40,000-contact iCloud/Outlook export, and identified the junk patterns and design decisions it handles.
 
 ## License
-MIT. See [LICENSE](LICENSE). Provided as is, with no warranty: back up your contacts first.
+MIT. See [LICENSE](LICENSE). Provided as is, with no warranty: back up your contacts first. Contributions welcome.
